@@ -66,7 +66,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .scroll::after {content: ''; position: absolute; left: 50%; bottom: 0; width: 1px; height: 32px; background-color: #e8833a;}
 /* 02 About */
 .about-grid {display: grid; grid-template-columns: 4fr 5fr 3fr; gap: 48px; align-items: start;}
-.about-photo img {display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 96% center; border-radius: 4px;}
+.about-photo img {display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 4px;}
 .about-photo figcaption {margin-top: 12px; font-size: 13px; color: #b5a995;}
 .about-lead {font-size: 24px; font-weight: 700; line-height: 1.5;}
 .about-desc {margin-top: 20px; color: #b5a995; line-height: 1.8;}
