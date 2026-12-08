@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>공룡 생존 게임 (가제) — 돌도끼에서 하이테크까지</title>
+  <meta name="description" content="돌도끼 하나로 시작해 공룡을 길들이고, 잊힌 기술을 되찾아 하이테크까지 시대를 넘기는 생존·제작 게임. 지금 만들고 있어요.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="공룡 생존 게임 (가제) — 돌도끼에서 하이테크까지">
+  <meta property="og:description" content="공룡을 길들이며 일곱 시대를 넘는 생존·제작 게임. 첫 테스트에 함께할 친구를 찾고 있어요.">
+  <meta property="og:image" content="https://sunney9998-stack.github.io/my-portfolio/img/og-image.jpg">
+  <meta property="og:url" content="https://sunney9998-stack.github.io/my-portfolio/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <header class="header">
+    <div class="wrap">
+      <h1 class="logo"><a href="#top">공룡 생존 게임<span class="logo-tag">가제</span></a></h1>
+      <nav class="menu">
+        <h2 class="blind">주 메뉴 영역</h2>
+        <ul>
+          <li><a href="#about">게임 소개</a></li>
+          <li><a href="#ages">시대</a></li>
+          <li><a href="#dinos">공룡 도감</a></li>
+          <li><a href="#devlog">개발 일지</a></li>
+          <li><a href="#news">소식</a></li>
+          <li><a href="#join">함께 만들기</a></li>
+        </ul>
+      </nav>
+      <a class="header-cta" href="#join">테스트 신청</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 01 Hero -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div class="hero-text">
+          <span class="hero-label">OPEN-WORLD SURVIVAL · CRAFTING · DINO TAMING</span>
+          <h2 class="hero-title">돌도끼 하나로,<br>시대를 넘어라</h2>
+          <p class="hero-lead"><strong>공룡을 길들이고, 잊힌 기술을 되찾아 하이테크까지.</strong></p>
+          <p class="hero-desc">낯선 해변에서 눈을 뜬 생존자가 돌과 나뭇가지로 첫 도구를 만들고, 모닥불을 피워 거점을 세웁니다. 혼자서, 또는 내가 초대한 친구들끼리만 사는 우리만의 땅입니다.</p>
+          <div class="hero-btns">
+            <a class="btn btn-main" href="#about">게임 소개 보기</a>
+            <a class="btn btn-line" href="#join">테스트 신청</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="img/hero-keyart.jpg" alt="해 질 녘 절벽 위 야영지에서 생존자가 길들인 파라사우롤로푸스 옆에 서서, 공룡 무리가 지나가는 밀림과 덩굴에 덮인 옛 탑을 내려다보는 그림" width="1400" height="788">
+          <span class="photo-tag">STONE AGE → HIGH-TECH</span>
+          <span class="photo-note">컨셉 아트</span>
+        </div>
+      </div>
+      <span class="hero-num" aria-hidden="true">01</span>
+      <a class="scroll" href="#about">Scroll</a>
+    </section>
+
+    <!-- 02 About -->
+    <section class="about sec" id="about">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">02</span>
+          <span class="sec-en">ABOUT THE GAME</span>
+          <h2 class="sec-title">게임 소개</h2>
+        </div>
+        <div class="about-grid">
+          <figure class="about-photo">
+            <img src="img/shot-first-person.jpg" alt="1인칭 시점 개발 중 화면. 가죽을 덮은 움막 옆 풀밭에 생존자가 서 있고, 멀리 높은 나무와 바위 절벽이 보인다" width="1400" height="591">
+            <figcaption>개발 중 화면 · 1인칭 시점 (2026.12)</figcaption>
+          </figure>
+          <div class="about-text">
+            <p class="about-lead">겉보기엔 원시시대, 사실은 문명이 사라지고 오랜 시간이 흐른 먼 미래.</p>
+            <p class="about-desc">유적의 벽화와 멈춘 기계가 넌지시 이야기를 들려줍니다. 탐험하며 재료를 모으고, 도구와 집을 만들고, 공룡을 길들여 더 멀리 나아가세요. 유적에서 찾은 기술 조각으로 거점의 불을 키우면 다음 시대가 열립니다.</p>
+            <ul class="pillars">
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-3 2-4 2-7 1 1 2 2 2 4 1-2 1-5 1-8z"/></svg>
+                <h3>돌도끼에서 하이테크까지</h3>
+                <p>내 손으로 시대를 넘기는 성장감</p>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18c2-6 6-9 11-9l3-4 1 5c2 1 3 3 3 6h-2l-1-2-2 4h-2l1-4H8l-2 4H4l1-3z"/></svg>
+                <h3>공룡은 사냥감이자 가족</h3>
+                <p>길들여서 타고, 일 시키고, 같이 싸우는 재미</p>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3z"/></svg>
+                <h3>우리끼리만의 땅</h3>
+                <p>모르는 사람과 다투지 않고, 친구와 역할을 나눠 사는 재미</p>
+              </li>
+            </ul>
+          </div>
+          <dl class="about-info">
+            <dt>장르</dt>
+            <dd>오픈월드 생존·제작 RPG</dd>
+            <dt>플랫폼</dt>
+            <dd>PC (스팀)</dd>
+            <dt>함께 하기</dt>
+            <dd>혼자, 또는 초대한 친구와</dd>
+            <dt>시점</dt>
+            <dd>위에서 보기 ↔ 1인칭</dd>
+            <dt>그래픽</dt>
+            <dd>실사 3D</dd>
+            <dt>지금 단계</dt>
+            <dd>프로토타입 제작 중</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Ages (Skills 구조) -->
+    <section class="ages sec" id="ages">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">03</span>
+          <span class="sec-en">SEVEN AGES</span>
+          <h2 class="sec-title">일곱 시대</h2>
+          <p class="sec-desc">거점의 불을 키울 때마다 만들 수 있는 것이 통째로 늘어납니다. 첫 버전은 석기와 청동기까지예요.</p>
+        </div>
+        <ul class="age-list">
+          <li class="age-card">
+            <img src="img/era-1.jpg" alt="" width="200" height="200">
+            <span class="age-en">01 · STONE AGE</span>
+            <h3>석기</h3>
+            <p>돌도끼, 창, 모닥불, 움막</p>
+            <span class="age-badge">첫 버전</span>
+          </li>
+          <li class="age-card">
+            <img src="img/era-2.jpg" alt="" width="200" height="200">
+            <span class="age-en">02 · BRONZE AGE</span>
+            <h3>청동기</h3>
+            <p>가마, 토기, 활, 가죽 안장, 밭</p>
+            <span class="age-badge">첫 버전</span>
+          </li>
+          <li class="age-card">
+            <img src="img/era-3.jpg" alt="" width="200" height="200">
+            <span class="age-en">03 · IRON AGE</span>
+            <h3>철기</h3>
+            <p>대장간, 철 도구와 갑옷, 석궁, 수레</p>
+          </li>
+          <li class="age-card">
+            <img src="img/era-4.jpg" alt="" width="200" height="200">
+            <span class="age-en">04 · GUNPOWDER</span>
+            <h3>화약</h3>
+            <p>화승총, 채광용 폭약, 대포</p>
+          </li>
+          <li class="age-card">
+            <img src="img/era-5.jpg" alt="" width="200" height="200">
+            <span class="age-en">05 · MACHINE</span>
+            <h3>기계</h3>
+            <p>연발총, 톱니 자동화, 공룡용 포탑 안장</p>
+          </li>
+          <li class="age-card">
+            <img src="img/era-6.jpg" alt="" width="200" height="200">
+            <span class="age-en">06 · MODERN</span>
+            <h3>현대</h3>
+            <p>발전기, 전등, 소총, 무전기</p>
+          </li>
+          <li class="age-card">
+            <img src="img/era-7.jpg" alt="" width="200" height="200">
+            <span class="age-en">07 · HIGH-TECH</span>
+            <h3>하이테크</h3>
+            <p>유적 동력로, 방어막, 첨단 부화기 (검토 중)</p>
+          </li>
+          <li class="age-card age-how">
+            <img src="img/art-ruin-machine.jpg" alt="" width="640" height="640">
+            <span class="age-en">HOW TO ADVANCE</span>
+            <h3>시대를 여는 법</h3>
+            <p>유적에서 기술 조각을 찾아 거점의 불을 키우세요. 모닥불 → 가마 → 용광로 → 발전기</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 04 Dinos (Portfolio 구조) -->
+    <section class="dinos sec" id="dinos">
+      <div class="wrap">
+        <div class="sec-head sec-head-row">
+          <div>
+            <span class="sec-num">04</span>
+            <span class="sec-en">DINO FIELD GUIDE</span>
+            <h2 class="sec-title">공룡 도감</h2>
+          </div>
+          <div class="dino-tabs" role="group" aria-label="공룡 분류">
+            <button type="button" class="tab is-active" data-filter="all" aria-pressed="true">전체</button>
+            <button type="button" class="tab" data-filter="tame" aria-pressed="false">길들이기</button>
+            <button type="button" class="tab" data-filter="wild" aria-pressed="false">야생과 우두머리</button>
+            <button type="button" class="tab" data-filter="next" aria-pressed="false">그다음</button>
+          </div>
+        </div>
+        <div class="dino-list">
+          <article class="dino-card" data-type="tame">
+            <img src="img/dino-triceratops.jpg" alt="등에 통나무와 바구니를 실은 트리케라톱스" width="640" height="640">
+            <div class="dino-body">
+              <span class="dino-meta">01 · 길들이기 · 첫 버전</span>
+              <h3>트리케라톱스</h3>
+              <p>먹이로 친해진 뒤 우리에 들여 길들입니다. 프로토타입에서 처음 길들인 공룡이에요.</p>
+              <dl>
+                <dt>사는 곳</dt><dd>초원</dd>
+                <dt>역할</dt><dd>짐꾼 · 벌목 · 방패</dd>
+              </dl>
+              <ul class="tags"><li>#짐꾼</li><li>#온순</li></ul>
+            </div>
+          </article>
+          <article class="dino-card" data-type="tame">
+            <img src="img/dino-parasaurolophus.jpg" alt="머리 뒤로 긴 볏이 뻗은 초록빛 파라사우롤로푸스" width="640" height="640">
+            <div class="dino-body">
+              <span class="dino-meta">02 · 길들이기 · 첫 버전</span>
+              <h3>파라사우롤로푸스</h3>
+              <p>위험이 오면 울음으로 알려 줍니다. 청동기의 가죽 안장을 얹으면 첫 탈것이 돼요.</p>
+              <dl>
+                <dt>사는 곳</dt><dd>초원</dd>
+                <dt>역할</dt><dd>경보 · 가벼운 짐 · 느린 탈것</dd>
+              </dl>
+              <ul class="tags"><li>#첫탈것</li><li>#먹이</li></ul>
+            </div>
+          </article>
+          <article class="dino-card" data-type="tame">
+            <img src="img/dino-pachycephalosaurus.jpg" alt="둥근 돌 같은 머리를 가진 파키케팔로사우루스" width="640" height="640">
+            <div class="dino-body">
+              <span class="dino-meta">03 · 길들이기 · 첫 버전</span>
+              <h3>파키케팔로사우루스</h3>
+              <p>경계심이 많아 덫으로 잡아 우리에서 길들입니다. 단단한 머리로 바위를 깨요.</p>
+              <dl>
+                <dt>사는 곳</dt><dd>숲 가장자리</dd>
+                <dt>역할</dt><dd>바위 깨는 일꾼</dd>
+              </dl>
+              <ul class="tags"><li>#일꾼</li><li>#덫</li></ul>
+            </div>
+          </article>
+          <article class="dino-card" data-type="wild">
+            <img src="img/dino-velociraptor.jpg" alt="붉은 깃털이 난 벨로시랩터의 개발 중 3D 모델" width="640" height="604">
+            <div class="dino-body">
+              <span class="dino-meta">04 · 야생 · 첫 버전</span>
+              <h3>벨로시랩터</h3>
+              <p>숲에서 무리로 사냥합니다. 하지만 불은 무서워해요. 횃불과 모닥불 곁이 안전합니다.</p>
+              <dl>
+                <dt>사는 곳</dt><dd>숲</dd>
+                <dt>역할</dt><dd>첫 버전의 적 · 나중엔 알부터 키우는 동료</dd>
+              </dl>
+              <ul class="tags"><li>#무리</li><li>#불을피함</li></ul>
+            </div>
+          </article>
+          <article class="dino-card" data-type="wild">
+            <img src="img/dino-compsognathus.jpg" alt="가느다란 몸에 긴 꼬리를 가진 작은 콤프소그나투스" width="640" height="640">
+            <div class="dino-body">
+              <span class="dino-meta">05 · 야생 · 첫 버전</span>
+              <h3>콤프소그나투스</h3>
+              <p>작고 재빠른 말썽꾼. 거점에 몰래 들어와 음식을 훔쳐 갑니다.</p>
+              <dl>
+                <dt>사는 곳</dt><dd>해안 · 숲</dd>
+                <dt>역할</dt><dd>음식 도둑 (길들이기 없음)</dd>
+              </dl>
+              <ul class="tags"><li>#말썽꾼</li></ul>
+            </div>
+          </article>
+          <article class="dino-card dino-boss" data-type="wild">
+            <img src="img/dino-allosaurus-boss.jpg" alt="몸에 줄무늬가 있는 거대한 알로사우루스 우두머리" width="640" height="640">
+            <div class="dino-body">
+              <span class="dino-meta">06 · 우두머리 · 첫 버전</span>
+              <h3>알로사우루스 우두머리</h3>
+              <p>첫 버전의 보스. 쓰러뜨리면 부러진 뿔을 남기고, 그 뿔을 둥지에 심으면 다시 나타납니다.</p>
+              <dl>
+                <dt>사는 곳</dt><dd>초원</dd>
+                <dt>전리품</dt><dd>부러진 뿔</dd>
+              </dl>
+              <ul class="tags"><li>#보스</li><li>#둥지</li></ul>
+            </div>
+          </article>
+          <article class="dino-card dino-goal" data-type="next">
+            <img src="img/dino-eggs.jpg" alt="무늬와 색이 다른 공룡 알 여러 개" width="700" height="614">
+            <div class="dino-body">
+              <span class="dino-meta">마지막 목표</span>
+              <h3>케찰코아틀루스</h3>
+              <p>가장 빠르고 센 하늘의 탈것. 야생에서는 길들일 수 없어, 절벽 꼭대기 둥지에서 알을 가져와 부화시켜야 합니다.</p>
+              <dl>
+                <dt>사는 곳</dt><dd>절벽 꼭대기 둥지</dd>
+                <dt>얻는 법</dt><dd>알 부화로만</dd>
+              </dl>
+              <ul class="tags"><li>#비행</li><li>#알부화</li></ul>
+            </div>
+          </article>
+          <article class="dino-card dino-unknown" data-type="next">
+            <div class="dino-mark" aria-hidden="true">?</div>
+            <div class="dino-body">
+              <span class="dino-meta">검토 중</span>
+              <h3>아직 기록이 없어요</h3>
+              <p>첫 버전 뒤에 만날 공룡들은 친구들의 의견을 듣고 다시 고르기로 했어요. 짐을 가장 많이 싣는 공룡, 물을 건너는 공룡, 움직이는 거점이 될 거대한 공룡이 후보예요.</p>
+              <ul class="tags"><li>#의견받는중</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Devlog (Blog 구조) -->
+    <section class="devlog sec" id="devlog">
+      <div class="wrap">
+        <div class="sec-head sec-head-row">
+          <div>
+            <span class="sec-num">05</span>
+            <span class="sec-en">DEVLOG</span>
+            <h2 class="sec-title">개발 일지</h2>
+            <p class="sec-desc">혼자서 주 10~20시간씩, 지금 어디까지 왔는지 솔직하게 남겨요.</p>
+          </div>
+          <div class="devlog-arrows">
+            <button type="button" class="arrow arrow-prev" aria-label="이전 글">←</button>
+            <button type="button" class="arrow arrow-next" aria-label="다음 글">→</button>
+          </div>
+        </div>
+        <ul class="post-track" id="blog-track">
+          <li class="post-card">
+            <img src="img/shot-tame-triceratops.jpg" alt="" width="1280" height="720">
+            <span class="post-date">2026.12.05 · 개발 중 화면</span>
+            <h3>피리를 불면 공룡이 움직여요</h3>
+            <p>길들인 공룡에게 "따라와 · 기다려 · 공격"을 뼈피리로 내립니다. 데리고 다니는 공룡은 두 마리로 정했어요.</p>
+          </li>
+          <li class="post-card">
+            <img src="img/shot-top-view.jpg" alt="" width="1200" height="840">
+            <span class="post-date">2026.12.02 · 개발 중 화면</span>
+            <h3>숲속 빈터, 첫 실사 장면</h3>
+            <p>가죽 움막과 돌을 두른 모닥불, 횃불 하나. 위에서 내려다본 실사 시험 장면이에요.</p>
+          </li>
+          <li class="post-card">
+            <img src="img/shot-first-person.jpg" alt="" width="1400" height="591">
+            <span class="post-date">2026.12.01 · 방향 전환</span>
+            <h3>위에서 보다가, 1인칭으로</h3>
+            <p>그림체를 실사로 바꾸고, 위에서 보기와 1인칭을 오갈 수 있게 했어요. 1인칭에서는 공룡의 약점이 보입니다.</p>
+          </li>
+          <li class="post-card">
+            <img src="img/dino-velociraptor.jpg" alt="" width="640" height="604">
+            <span class="post-date">2026.12.01 · 프로토타입</span>
+            <h3>공룡 판 통과</h3>
+            <p>랩터는 불을 피하고, 트리케라톱스는 건드리면 화를 냅니다. 쓰러지면 마지막으로 잔 불 옆에서 깨어나요.</p>
+          </li>
+          <li class="post-card">
+            <img src="img/art-night-camp.jpg" alt="" width="900" height="507">
+            <span class="post-date">2026.11.20 · 프로토타입</span>
+            <h3>도끼질 한 번을 다듬기</h3>
+            <p>닿는 거리와 몸 틀기를 영상으로 나란히 비교하며 맞췄어요. 나무는 도끼로 다섯 번 치면 쓰러집니다.</p>
+          </li>
+          <li class="post-card">
+            <img src="img/art-grassland.jpg" alt="" width="900" height="507">
+            <span class="post-date">2026.11.15 · 시작</span>
+            <h3>프로토타입을 시작했어요</h3>
+            <p>목표는 "나무 베기 → 불 피우기 → 공룡 한 마리 길들이기". 여덟 묶음으로 나눠 하나씩 만들고 있어요.</p>
+          </li>
+          <li class="post-card">
+            <img src="img/art-ruin-gate.jpg" alt="" width="900" height="507">
+            <span class="post-date">2026.11.12 · 기획</span>
+            <h3>기획 확정</h3>
+            <p>세 기둥, 일곱 시대, 공룡 16종 후보. 질문 50개에 답하며 게임의 뼈대를 정했어요.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 06 News (Board 구조) -->
+    <section class="news sec" id="news">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">06</span>
+          <span class="sec-en">NEWS</span>
+          <h2 class="sec-title">소식</h2>
+          <p class="sec-desc">새로 정해진 것과 바뀐 것을 짧게 알려 드려요.</p>
+        </div>
+        <ol class="news-list">
+          <li><strong class="news-num">공지</strong><span class="news-title">친구들과 하는 첫 테스트는 실사 그림이 완성된 뒤에 열어요</span><span class="news-date">2026.12.04</span></li>
+          <li><strong class="news-num">공지</strong><span class="news-title">게임 이름은 아직 짓는 중이에요. 후보 12개를 두고 고르고 있어요</span><span class="news-date">2026.11.12</span></li>
+          <li><span class="news-num">04</span><span class="news-title">길들인 공룡은 쓰러지면 돌아오지 않아요. 안장과 짐은 그 자리에 남아요</span><span class="news-date">2026.12.05</span></li>
+          <li><span class="news-num">03</span><span class="news-title">한 번에 데리고 다니는 공룡은 두 마리로 정했어요</span><span class="news-date">2026.12.05</span></li>
+          <li><span class="news-num">02</span><span class="news-title">첫 테스트 지역은 해변 · 숲 · 초원 세 곳이에요</span><span class="news-date">2026.12.04</span></li>
+          <li><span class="news-num">01</span><span class="news-title">집은 바닥판 · 기둥 · 벽 · 문 · 지붕을 붙여 짓는 방식으로 만들어요</span><span class="news-date">2026.12.04</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 07 Join (Contact 구조) -->
+    <section class="join sec" id="join">
+      <div class="wrap">
+        <div class="join-info">
+          <div class="sec-head">
+            <span class="sec-num">07</span>
+            <span class="sec-en">JOIN THE TEST</span>
+            <h2 class="sec-title">함께 만들기</h2>
+          </div>
+          <p class="join-desc">첫 테스트에 함께할 친구와 아이디어를 모으고 있어요. 아래 칸을 채우고 답을 복사해 단톡방에 붙여 넣어 주세요.</p>
+          <dl class="join-dl">
+            <dt>첫 테스트</dt>
+            <dd>실사 판이 완성된 뒤 · 해변 · 숲 · 초원</dd>
+            <dt>방식</dt>
+            <dd>초대한 친구끼리 · PC</dd>
+            <dt>답 받는 곳</dt>
+            <dd>단톡방 (연락처는 받지 않아요)</dd>
+          </dl>
+          <ul class="roles">
+            <li>플레이 테스트</li>
+            <li>그림 고르기</li>
+            <li>아이디어</li>
+            <li>수치 맞추기</li>
+            <li>이름 짓기</li>
+          </ul>
+        </div>
+        <form class="join-form" id="join-form">
+          <label class="blind" for="nick">닉네임</label>
+          <input type="text" id="nick" name="nick" placeholder="닉네임" required>
+          <label class="blind" for="role">하고 싶은 일</label>
+          <input type="text" id="role" name="role" placeholder="하고 싶은 일 (예: 플레이 테스트)" required>
+          <label class="blind" for="msg">하고 싶은 말</label>
+          <textarea id="msg" name="msg" placeholder="하고 싶은 말 (게임 이름 아이디어도 좋아요)" maxlength="500" required></textarea>
+          <p class="count"><span id="msg-count">0</span> / 500</p>
+          <button type="submit" class="btn btn-main">내 답 복사하기</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer-logo">공룡 생존 게임 <span>가제</span></p>
+      <nav class="footer-menu">
+        <h2 class="blind">하단 메뉴 영역</h2>
+        <ul>
+          <li><a href="#about">게임 소개</a></li>
+          <li><a href="#ages">시대</a></li>
+          <li><a href="#dinos">공룡 도감</a></li>
+          <li><a href="#devlog">개발 일지</a></li>
+          <li><a href="#news">소식</a></li>
+          <li><a href="#join">함께 만들기</a></li>
+        </ul>
+      </nav>
+      <p class="footer-note">그림 안내 — "컨셉 아트"와 공룡 그림은 게임 개발용으로 생성형 AI 도구로 만든 시안이며, "개발 중 화면"은 실제 프로토타입 화면입니다. 출시 때와 다를 수 있어요.</p>
+      <small>© 2026 공룡 생존 게임 (가제). All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
