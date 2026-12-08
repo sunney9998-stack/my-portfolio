@@ -47,7 +47,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .header-cta:hover {background-color: #f39a55;}
 /* Hero */
 .hero {position: relative; padding: 180px 0 140px; overflow: hidden;}
-.hero::before {content: ''; position: absolute; inset: 0; background: url(../img/bg-world-wide.jpg) center top / cover no-repeat; opacity: 0.14;}
+.hero::before {content: ''; position: absolute; inset: 0; background: url(../img/real-camp-wide.jpg) center / cover no-repeat; opacity: 0.12;}
 .hero::after {content: ''; position: absolute; top: 0; right: 0; width: 35%; height: 64%; background-color: #3a1f10;}
 .hero .wrap {position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: center;}
 .hero-text {width: 500px;}
@@ -83,14 +83,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .age-list {display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;}
 .age-card {position: relative; padding: 28px; overflow: hidden; border: 1px solid #3a3128; border-radius: 12px; background: linear-gradient(180deg, #1f1a15 0%, #17130f 100%);}
 .age-card:nth-child(-n+2) {border-color: #6b5a2e; background: linear-gradient(180deg, #2a2116 0%, #17130f 100%);}
-.age-card img {width: 72px; height: 72px; border-radius: 14px; object-fit: cover;}
+.age-card img {display: block; width: calc(100% + 56px); max-width: none; height: auto; margin: -28px -28px 0; aspect-ratio: 4 / 3; object-fit: cover;}
 .age-en {display: block; margin-top: 24px; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #e8833a;}
 .age-card h3 {margin-top: 10px; font-family: 'Black Han Sans', sans-serif; font-size: 28px; font-weight: 400;}
 .age-card p {margin-top: 12px; font-size: 14px; color: #b5a995; line-height: 1.6;}
-.age-badge {position: absolute; top: 28px; right: 28px; padding: 6px 10px; border-radius: 999px; background-color: rgba(154, 171, 85, 0.15); font-size: 12px; font-weight: 700; color: #9aab55;}
+.age-badge {position: absolute; top: 16px; right: 16px; background-color: rgba(20, 17, 14, 0.85); padding: 6px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: #9aab55;}
 .age-how {border-style: dashed;}
-.age-how img {position: absolute; right: -40px; bottom: -40px; width: 180px; height: 180px; border-radius: 0; opacity: 0.6; mix-blend-mode: multiply;}
-.age-how h3, .age-how p, .age-how .age-en {position: relative;}
 /* 04 Dinos */
 .dino-tabs {display: flex; gap: 8px;}
 .tab {height: 44px; padding: 0 20px; border-radius: 999px; background-color: #1f1a15; border: 1px solid #3a3128; color: #b5a995; font-family: inherit; font-size: 15px; font-weight: 500; transition: background-color 250ms, color 250ms;}
@@ -158,7 +156,7 @@ strong.news-num {color: #e8833a; font-weight: 700;}
 .footer-note {grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid #2a231d; font-size: 13px; color: #b5a995; line-height: 1.7;}
 .footer small {grid-column: 1 / -1; font-size: 12px; color: #b5a995;}
 /* 404 */
-.lost {display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; min-height: 100%; padding: 40px; text-align: center; background: linear-gradient(rgba(20, 17, 14, 0.75), rgba(20, 17, 14, 0.75)), url(../img/art-night-camp.jpg) center / cover no-repeat;}
+.lost {display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; min-height: 100%; padding: 40px; text-align: center; background: linear-gradient(rgba(20, 17, 14, 0.75), rgba(20, 17, 14, 0.75)), url(../img/real-night.jpg) center / cover no-repeat;}
 .lost-title {font-family: 'Black Han Sans', sans-serif; font-size: 56px; font-weight: 400; line-height: 1.2;}
 .lost-desc {color: #efe6d8; line-height: 1.7;}
 /* 움직임 줄이기 */
